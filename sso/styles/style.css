@@ -1,0 +1,159 @@
+/* إعدادات أساسية */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #ffffff;
+  font-family: "Tahoma", sans-serif;
+  overflow: hidden; /* يمنع السكرول */
+}
+
+/* الهيدر */
+header {
+  display: flex;
+  justify-content: flex-start; /* شعار الأمانة يسار */
+  align-items: center;
+  padding: 1rem;
+}
+
+header .logo {
+  height: 80px;
+  max-width: 100%;
+}
+
+/* الكارد */
+.card {
+  border-radius: 20px;
+  box-shadow: 0 0 10px #1F6631;
+  background-color: #166A45;
+  color: #ffffff;
+  border: none;
+  width: 100%;
+  max-width: 700px;   /* العرض */
+  min-height: 500px;  /* ✅ طول الكارد أطول */
+  margin: auto;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-body img {
+  margin: 0 auto; /* جميع الصور في الوسط */
+}
+
+/* العناوين */
+.text-brown {
+  color: #ffffff;
+}
+
+.h4 {
+  font-size: 1px;
+}
+
+.text-muted {
+  --bs-text-opacity: 1;
+  color: #ffffff !important;
+  font-weight: bold;
+}
+
+/* أيقونة الدخول */
+.icon-login {
+  width: 120px;
+  max-width: 50%;
+}
+
+/* زر تسجيل الدخول */
+.login-btn {
+  background: #F7FDF9;
+  border: 1px solid #104631;
+  color: #104631;
+  font-weight: bold;
+  transition: 0.3s;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 10px 20px;
+  width: 80%;
+  margin: 0 auto;
+  margin-bottom: 40px; /* ✅ مسافة أكبر بين الزر والصور */
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.login-btn:hover {
+  background: #104631;
+  color: #fff;
+}
+
+/* نقش أسفل الزر */
+.login-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  background: url('/image/engraving.png') repeat-x;
+  background-size: cover;
+}
+
+/* أيقونة داخل الزر */
+.btn-icon {
+  width: 25px;
+  height: 25px;
+  margin-left: 10px;
+  vertical-align: middle;
+    margin-bottom: 200px;
+}
+.imglogin{
+width: 30%;
+
+}
+/* الشعارات */
+.nic-logo {
+  width: 150px;
+  max-width: 70%;
+}
+
+.Asiramg{
+width: 30%;
+}
+
+
+/* الفوتر */
+.footer {
+  margin-top: 150px;
+  font-size: 13px;
+  color: #104631;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ارتفاع مخصص */
+.min-vh-70 {
+  min-height: 70vh;
+}
+
+/* تحسينات الرسبونسف */
+@media (max-width: 768px) {
+  .card-body { padding: 2rem 1.5rem; }
+  .icon-login { width: 100px; }
+  .nic-logo { width: 120px; }
+  .login-btn { font-size: 0.9rem; }
+  .btn-icon { width: 20px; height: 20px; }
+}
+
+@media (max-width: 480px) {
+  header .logo { height: 50px; }
+  .card-body { padding: 1.5rem 1rem; }
+  .icon-login { width: 80px; }
+  .nic-logo { width: 100px; }
+  .login-btn { font-size: 0.85rem; }
+  .btn-icon { width: 18px; height: 18px; }
+}
